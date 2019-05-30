@@ -24,7 +24,7 @@ Tarea: Desarrollar una función que convierta un lista de 1 byte a un número de
 
 8) Como usuario, quiero que el auto realice ciertos movimientos de forma automática.
 
-Tarea: Implementar las funciones  en Python encargadas de ejecutar los movimientos automáticos que debe realizar el auto.
+Tarea: Implementar las funciones  en Arduino encargadas de ejecutar los movimientos automáticos que debe realizar el auto.
 
 9) Como administrador, quiero que el esp8266 se conecte siempre a una ip predefinida.
 
